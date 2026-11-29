@@ -1,6 +1,7 @@
 # LearnTrack
 Student &amp; Course Management System
-
+## Submission
+Java console-based Student, Course and Enrollment Management System.
 ## Class Diagram
 
 ```mermaid
